@@ -1,0 +1,74 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Lego Classic Bricks",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.7,
+    "availableQuantity": 75,
+    "description": "A timeless set of colorful Lego bricks.",
+    "pictureURL": "https://i.ibb.co/RGFMpm4d/pecture1.png",
+    "subCategory": "Building Blocks"
+  },
+  {
+    "toyId": 2,
+    "toyName": "Rainbow Puzzle",
+    "sellerName": "Happy Toys",
+    "sellerEmail": "hello@happytoys.com",
+    "price": 19.5,
+    "rating": 4.2,
+    "availableQuantity": 40,
+    "description": "A colorful wooden puzzle for toddlers.",
+    "pictureURL": "https://i.ibb.co/P7m9dgJ/58586.jpg",
+    "subCategory": "Puzzles"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Remote Truck",
+    "sellerName": "City Toys",
+    "sellerEmail": "sales@citytoys.com",
+    "price": 39.99,
+    "rating": 4.5,
+    "availableQuantity": 30,
+    "description": "Durable remote-control truck for ages 6+.",
+    "pictureURL": "https://i.ibb.co/R4pgyfnV/49316962993-e15e04c8e4-b.jpg",
+    "subCategory": "Vehicles"
+  },
+  {
+    "toyId": 4,
+    "toyName": "Stuffed Bear",
+    "sellerName": "Cuddle Corner",
+    "sellerEmail": "support@cuddlecorner.com",
+    "price": 14.0,
+    "rating": 4.9,
+    "availableQuantity": 150,
+    "description": "Soft and cute stuffed bear.",
+    "pictureURL": "https://i.ibb.co/wrssYmZM/949b96e76daf8b96796b31fa5176b9e5.jpg",
+    "subCategory": "Stuffed"
+  },
+  {
+    "toyId": 5,
+    "toyName": "Art Kit",
+    "sellerName": "Little Artists",
+    "sellerEmail": "info@littleartists.com",
+    "price": 24.99,
+    "rating": 4.6,
+    "availableQuantity": 60,
+    "description": "Complete art kit for creative kids.",
+    "pictureURL": "https://i.ibb.co/Nd5fwfLM/71-Os-NQlzt-CL-UF350-350-QL80.jpg",
+    "subCategory": "Art & Craft"
+  },
+  {
+    "toyId": 6,
+    "toyName": "Teddy Bear",
+    "sellerName": "TuneToys",
+    "sellerEmail": "contact@tunetoys.com",
+    "price": 59.99,
+    "rating": 4.3,
+    "availableQuantity": 20,
+    "description": "Soft and cuddly teddy bear — the perfect snuggle buddy for kids!.",
+    "pictureURL": "https://i.ibb.co/FkGwKm4b/teddy-cute-smiley-love.jpg",
+    "subCategory": "Teddy Bear"
+  }
+]
